@@ -1,0 +1,36 @@
+# Node modules
+/node_modules
+
+# Environment variables - QUAN TRỌNG: Không commit private key!
+.env
+.env.local
+
+# Compilation output
+/dist
+
+# pnpm deploy output
+/bundle
+
+# Hardhat Build Artifacts
+/artifacts
+
+# Hardhat compilation (v2) support directory
+/cache
+
+# Typechain output
+/types
+/typechain
+/typechain-types
+
+# Hardhat coverage reports
+/coverage
+coverage.json
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+
+# macOS
+.DS_Store

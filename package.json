@@ -1,0 +1,33 @@
+{
+  "name": "blockchain_xacthuctailieu",
+  "version": "1.0.0",
+  "description": "Hệ thống xác thực tài liệu sử dụng Blockchain và IPFS",
+  "main": "index.js",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "test": "hardhat test",
+    "compile": "hardhat compile",
+    "clean": "hardhat clean",
+    "node": "hardhat node",
+    "check": "hardhat run scripts/check-account.js --network hoodi",
+    "check:celo": "hardhat run scripts/check-account.js --network celoSepolia",
+    "deploy:local": "hardhat run scripts/deploy.js --network localhost",
+    "deploy:hoodi": "hardhat run scripts/deploy.js --network hoodi",
+    "deploy:celo": "hardhat run scripts/deploy.js --network celoSepolia",
+    "deploy:holesky": "hardhat run scripts/deploy.js --network holesky",
+    "interact:local": "hardhat run scripts/interact.js --network localhost",
+    "interact:hoodi": "hardhat run scripts/interact.js --network hoodi",
+    "interact:celo": "hardhat run scripts/interact.js --network celoSepolia",
+    "interact:holesky": "hardhat run scripts/interact.js --network holesky"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^2.0.2",
+    "dotenv": "^17.2.3",
+    "hardhat": "^2.28.3"
+  }
+}
